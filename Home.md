@@ -1,11 +1,11 @@
 Welcome to the Borrower-Details-Database wiki!
 
-### Problem Statement
+## Problem Statement
 In the previous system, each customer's information was maintained in a separate Excel sheet. Each Excel file contained multiple worksheets capturing various details about the customer. These included demographic information, bank statement history, and other personal data such as the number of family members and the number of vehicles owned. This method of storing data presented several challenges, including difficulties in data retrieval, lack of standardization, and increased risk of data inconsistency.
 
 To improve efficiency and ensure data integrity, it became necessary to consolidate all this information into a single, centralized database. MySQL was chosen as the preferred platform for this database due to its robustness, scalability, and compatibility with our existing systems. The goal was to create a streamlined process that could update the database with new customer information seamlessly.
 
-### Approach
+## Approach
 The approach to solve this problem involved the following steps:
 
 1. **Data Importation**:
